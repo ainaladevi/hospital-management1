@@ -9,8 +9,9 @@ import ProtectedRoute from "../config-service/ProtectedRoute.jsx";
 import DoctorApp from "../doctors/src/App";
 import Receptionist from "../Receptionist/src/App";
 import Surgeon from "../Surgeon/src/App";
-// import Nurse from "../Nurse/src/App";
+import Nurse from "../Nurse/src/App";
 import Pharma from "../Pharma/src/App";
+import LabTechnician from "../Labtechnician/src/App";
 
 const adminPlaceholderRoutes = [
   {
@@ -86,16 +87,16 @@ const router = createHashRouter([
       },
     ],
   },
-  // {
-  //   element:<ProtectedRoute 
-  //   allowedRoles={["Nurse"]} />,
-  //   children:[
-  //       {
-  //       path:"/nurse/*",
-  //       element:<Nurse/>,
-  //     },
-  //   ],
-  // },
+  {
+    element:<ProtectedRoute 
+    allowedRoles={["Nurse"]} />,
+    children:[
+        {
+        path:"/nurse/*",
+        element:<Nurse/>,
+      },
+    ],
+  },
   {
     element:<ProtectedRoute 
     allowedRoles={["Pharmacist"]} />,
@@ -103,6 +104,16 @@ const router = createHashRouter([
         {
         path:"/pharma/*",
         element:<Pharma/>,
+      },
+    ],
+  },
+  {
+    element:<ProtectedRoute 
+    allowedRoles={["Lab Technician"]} />,
+    children:[
+        {
+        path:"/lab/*",
+        element:<LabTechnician/>,
       },
     ],
   },

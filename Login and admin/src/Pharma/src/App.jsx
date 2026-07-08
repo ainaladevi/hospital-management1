@@ -14,16 +14,16 @@ function App() {
   return (
     <>
         <Routes>
-          <Route element={<AppLayout />}>
-            <Route path="/" element={<DashboardPage />}></Route>
-            <Route path="/PrescriptionPage" element={<PrescriptionsPage />}></Route>
-            <Route path="/InventoryPage" element={<InventoryPage />}></Route>
-            <Route path="/DispensingPage" element={<DispensingPage />}></Route>
-            <Route path="/allpage" element={<AllPage />}></Route>
-            <Route path="/lowstock" element={<LowStockPage />}></Route>
-            <Route path="/expiring" element={<ExpiringPage />}></Route>
-          </Route>
-        </Routes>
+      <Route path="/" element={<AppLayout />}>
+        <Route index element={<DashboardPage />} />
+        <Route path="PrescriptionPage" element={<PrescriptionsPage />} />
+        <Route path="InventoryPage" element={<InventoryPage />} />
+        <Route path="DispensingPage" element={<DispensingPage />} />
+        <Route path="allpage" element={<AllPage />} />
+        <Route path="lowstock" element={<LowStockPage />} />
+        <Route path="expiring" element={<ExpiringPage />} />
+      </Route>
+    </Routes>
     </>
   )
 }

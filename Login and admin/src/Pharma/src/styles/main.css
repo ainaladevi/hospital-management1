@@ -227,7 +227,7 @@ body,
   height: 24px;
   font-weight: 400;
   font-size: 16px;
-  line-height: 24px;
+  line-height: 10px;
   letter-spacing: 0px;
   color: #314158;
 }
@@ -3379,7 +3379,7 @@ body,
 }
 .alert-cards {
   height: 326.3px;
-  width: 603px;
+  width: 523px;
   gap: 16px;
   border-radius: 16.4px;
   border-width: 0.8px;
@@ -3993,7 +3993,7 @@ body,
   align-items: flex-start;
 }
 .dispensing-section1 {
-  height: 780px;
+  height: 850px;
   padding: 20px;
   margin-top: 20px;
   border-radius: 16.4px;
@@ -4055,7 +4055,7 @@ body,
   left: 24.8px;
   background-color: #f8fafc;
 }
-.prescription-heading {
+.prescription-heading1 {
   height: 26px;
   font-weight: 600;
   font-style: Semibold;

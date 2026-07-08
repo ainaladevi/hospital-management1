@@ -60,11 +60,13 @@ function LoginForm() {
         } else if(response.user.role === "Surgeon"){
           navigate("/surgeon")
         } 
-        // else if(response.user.role === "Nurse"){
-        //   navigate("/nurse")
-        // } 
+        else if(response.user.role === "Nurse"){
+          navigate("/nurse")
+        } 
         else if(response.user.role === "Pharmacist"){
           navigate("/pharma")
+        } else if(response.user.role === "Lab Technician"){
+          navigate("/lab")
         }
          else {
           navigate("/placeholder");

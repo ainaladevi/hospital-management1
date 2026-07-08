@@ -26,7 +26,7 @@ const PharmacyDashboardCards = () => {
         </div>
       </div>
       <div className="stock row mt-4">
-        <div className="alert-cards col-lg-6">
+        <div className="alert-cards col-lg-5">
           <h3 className="alert-head">Low Stock Alerts</h3>
           <div className="alert-card-items mt-3">
             <div className="alert-items">
@@ -58,7 +58,7 @@ const PharmacyDashboardCards = () => {
           <button className="record-btn1" onClick={() => console.log("Reorder request sent!")}>Recorder</button>
         </div>
         </div>
-      <div className="alert-cards col-lg-6">
+      <div className="alert-cards col-lg-5">
         <h3 className="alert-head">Expiry Alerts</h3>
         <div className="alert-card-items">
           <div className="alert-items">

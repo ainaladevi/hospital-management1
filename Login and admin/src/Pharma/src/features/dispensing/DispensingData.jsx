@@ -14,7 +14,7 @@ const DispensingData = () => {
             </div>
         </div>
         <div className="prescription-details">
-            <h3 className='prescription-heading'>Prescription Details</h3>
+            <h3 className='prescription-heading1'>Prescription Details</h3>
             <div className="prescription-inner-details">
                 <span>Patient:</span>
                 <span>John Anderson</span>

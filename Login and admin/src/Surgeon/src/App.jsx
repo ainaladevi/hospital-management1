@@ -26,9 +26,8 @@ function App() {
       case 3:
       case "Surgical Patients":
         return <Dashboard />;
-
       default:
-        return <h2>Select a page... (Value received: {activePage})</h2>;
+        return <Dashboard/>
     }
   };
 

@@ -33,7 +33,9 @@ const Sidebar = () => {
 
             <div className="dashboard-item">
               <NavLink
-                to="/"
+                to="/pharma"
+                end
+                style={{width: "94%"}}
                 className={({ isActive }) =>
                   isActive ? "sidebar-items active-menu" : "sidebar-items"
                 }
@@ -45,7 +47,8 @@ const Sidebar = () => {
               </NavLink>
             </div>
             <NavLink
-              to="/PrescriptionPage"
+              to="/pharma/PrescriptionPage"
+              style={{width: "94%"}}
               className={({ isActive }) =>
                 isActive ? "sidebar-items active-menu" : "sidebar-items"
               }
@@ -56,7 +59,8 @@ const Sidebar = () => {
               </span>
             </NavLink>
             <NavLink
-              to="/Inventorypage"
+              to="/pharma/Inventorypage"
+              style={{width: "94%"}}
               className={({ isActive }) =>
                 isActive ? "sidebar-items active-menu" : "sidebar-items"
               }
@@ -67,7 +71,8 @@ const Sidebar = () => {
               </span>
             </NavLink>
             <NavLink
-              to="/DispensingPage"
+              to="/pharma/DispensingPage"
+              style={{width: "94%"}}
               className={({ isActive }) =>
                 isActive ? "sidebar-items active-menu" : "sidebar-items"
               }

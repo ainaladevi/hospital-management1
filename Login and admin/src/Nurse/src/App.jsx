@@ -1,28 +1,31 @@
-import { useState } from 'react'
-import './Nurse/Styling.css'
+import { useState } from "react";
+import "./styles/Styling.css";
 import { Routes, Route } from "react-router-dom";
-import NursingDashboard1 from './Nurse/NursingDashboard1';
-import BedManagement from './Nurse/BedManagement';
-import PatientCarePage from './Nurse/PatientCarePage';
-import VitalsMonitoringPage from './Nurse/VitalsMonitoringPage';
-import TasksPage from './Nurse/TasksPage';
+import DashboardLayout from "./layouts/DashboardLayout";
+import DashboardPage from "./pages/DashboardPage";
+import BedManagementPage from "./pages/BedManagementPage";
+import PatientCarePage from "./pages/PatientCarePage";
+import VitalsMonitoringPage from "./pages/VitalsMonitoringPage";
+import TasksPage from "./pages/TasksPage";
 
 function App() {
-  const [count, setCount] = useState(0)
+  const [count, setCount] = useState(0);
 
   return (
     <>
       <div>
         <Routes>
-          <Route path="/" element={<NursingDashboard1 />}></Route>
-          <Route path="/BedManagement" element={<BedManagement />}></Route>
-          <Route path="/Patientcarepage" element={<PatientCarePage />}></Route>
-          <Route path="/VitalsMonitoring" element={<VitalsMonitoringPage />}></Route>
-          <Route path="/TasksPage" element={<TasksPage />}></Route>
+          <Route path="/" element={<DashboardLayout />}>
+            <Route index element={<DashboardPage />} />
+            <Route path="BedManagement" element={<BedManagementPage />} />
+            <Route path="Patientcarepage" element={<PatientCarePage />} />
+            <Route path="VitalsMonitoring" element={<VitalsMonitoringPage />} />
+            <Route path="TasksPage" element={<TasksPage />} />
+          </Route>
         </Routes>
       </div>
     </>
-  )
+  );
 }
 
-export default App
+export default App;
