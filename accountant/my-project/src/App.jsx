@@ -1,43 +1,24 @@
-import "./App.css";
+import './styles/App.css';
 import { Route, Routes } from "react-router-dom";
-import Sidebar from "./Hospital Website/Sidebar";
-import Navbar from "./Hospital Website/Navbar";
-import Finance from "./Hospital Website/FinanceDasboard";
-import KPI from "./Hospital Website/KPI";
-import Charts from "./Hospital Website/Charts";
-import Recent from "./Hospital Website/Recent transaction";
-import InvoicingBilling from "./Hospital Website/InvoicingBilling";
-import Receivables from "./Hospital Website/Receivables";
-import FInanceReport from "./Hospital Website/FInanceReport";
-import Refunds from "./Hospital Website/Refunds";
-
-const Dashboard = () => (
-  <>
-    <Finance />
-    <KPI />
-    <Charts />
-    <Recent />
-  </>
-);
+import DashboardLayout from "./layouts/DashboardLayout";
+import DashboardPage from "./pages/DashboardPage";
+import InvoicingBillingPage from "./pages/InvoicingBillingPage";
+import ReceivablesPage from "./pages/ReceivablesPage";
+import FinanceReportPage from "./pages/FinanceReportPage";
+import RefundsPage from "./pages/RefundsPage";
 
 function App() {
   return (
     <div className="App">
-      <div className="app-layout">
-        <Sidebar />
-
-        <main className="content">
-          <Navbar />
-
-          <Routes>
-            <Route path="/" element={<Dashboard />} />
-            <Route path="/invoicing" element={<InvoicingBilling />} />
-            <Route path="/receivables" element={<Receivables />} />
-            <Route path="/financial-reports" element={<FInanceReport />} />
-            <Route path="/Refunds" element={<Refunds />} />
-          </Routes>
-        </main>
-      </div>
+      <Routes>
+        <Route element={<DashboardLayout />}>
+          <Route path="/" element={<DashboardPage />} />
+          <Route path="/invoicing" element={<InvoicingBillingPage />} />
+          <Route path="/receivables" element={<ReceivablesPage />} />
+          <Route path="/financial-reports" element={<FinanceReportPage />} />
+          <Route path="/Refunds" element={<RefundsPage />} />
+        </Route>
+      </Routes>
     </div>
   );
 }

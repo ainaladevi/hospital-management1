@@ -17,7 +17,7 @@ const Sidebar = () => {
         id="sidebarMenu"
         className="collapse d-lg-block sidebar collapse bg-white"
       >
-            <div className="position-fixed">
+            <div className="position-fixed" style={{width: "210px"}}>
               <div className="list-group list-group-flush ms-1 mt-1">
                 <div className="header">
                               <div className="header-content">
@@ -85,7 +85,7 @@ const Sidebar = () => {
           </div>
         </div>
       </nav>
-        <div className="sidebar-footer position-fixed">
+        <div className="sidebar-footer position-fixed" style={{width: "210px"}}>
           <div className="footer-admin">
             <img src={admin} />
             <div>

@@ -12,6 +12,8 @@ import Surgeon from "../Surgeon/src/App";
 import Nurse from "../Nurse/src/App";
 import Pharma from "../Pharma/src/App";
 import LabTechnician from "../Labtechnician/src/App";
+import InventoryManagement from "../Inventory-management/src/App";
+import Accountant from "../Accountant/src/App";
 
 const adminPlaceholderRoutes = [
   {
@@ -37,10 +39,10 @@ const router = createHashRouter([
     element: <Login />,
   },
   {
-    element: <ProtectedRoute allowedRoles={["Administrator"]} />,
+    path: "/admin",
     children: [
       {
-        path: "/admin/dashboard",
+        path: "dashboard",
         element: <AdminDashboard />,
       },
       {
@@ -112,8 +114,28 @@ const router = createHashRouter([
     allowedRoles={["Lab Technician"]} />,
     children:[
         {
-        path:"/lab/*",
+        path:"/labtechnician/*",
         element:<LabTechnician/>,
+      },
+    ],
+  },
+  {
+    element:<ProtectedRoute 
+    allowedRoles={["Inventory Manager"]} />,
+    children:[
+        {
+        path:"/inventorymanager/*",
+        element:<InventoryManagement/>,
+      },
+    ],
+  },
+  {
+    element:<ProtectedRoute 
+    allowedRoles={["Accountant"]} />,
+    children:[
+        {
+        path:"/accountant/*",
+        element:<Accountant/>,
       },
     ],
   },

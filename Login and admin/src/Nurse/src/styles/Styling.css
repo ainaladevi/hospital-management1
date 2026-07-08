@@ -108,11 +108,12 @@ body,
   border: 0 !important;
 }
 .sidebar-items {
-  display: inline-flex;
+  display: flex;
   align-items: center;
+  justify-content: flex-start;
   flex-direction: row;
   gap: 12px;
-  width: auto;
+  width: 100% !important;
   height: 48px;
   text-decoration: none;
   font-weight: 400;
@@ -120,7 +121,8 @@ body,
   font-size: 16px;
   line-height: 24px;
   letter-spacing: 0px;
-  text-align: center;
+  text-align: left;
+  padding-left: 20px;
   color: #45556c;
 }
 .active-menu {
@@ -144,6 +146,8 @@ body,
   display: flex;
   flex-direction: column;
   width: 255.2px;
+  bottom: 0;
+  left: 0;
   height: 132.8px;
   border-top: 0.8px;
   padding-top: 16.8px;
@@ -206,11 +210,11 @@ body,
   margin-left: 0;
   top: 0;
   right: 0;
-  left: 255px;
+  left: 255.2px;
   position: fixed;
   display: flex;
   justify-content: space-between;
-  width: calc(100vw - 255px);
+  width: calc(100vw - 255.2px);
 }
 .container-fluid {
   display: flex;
@@ -299,12 +303,13 @@ body,
 .app-layout {
   display: flex;
   min-height: 100vh;
-  margin-left: 155px;
+  margin-left: 0 !important;
   right: 0;
 }
 .content {
   flex: 1;
-  margin-left: 110px;
+  margin-left: 255.2px !important;
+  padding-top: 64px;
   overflow-x: hidden;
 }
 .hero-main {

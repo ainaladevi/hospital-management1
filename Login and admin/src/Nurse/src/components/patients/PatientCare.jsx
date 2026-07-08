@@ -5,9 +5,9 @@ import { LuClipboardList } from "react-icons/lu";
 
 const PatientCare = () => {
   return (
-    <section className=" patientcare-section mt-5">
-      <div className="row gap-2 ms-2">
-        <div className="bed-card col-lg-5">
+    <section className="container-fluid p-0 patientcare-section mt-5">
+      <div className="row g-4">
+        <div className="bed-card col-lg-6">
           <div className="bed-inner-content">
             <p className="bed-inner-data">Bed Status by Ward</p>
           </div>
@@ -59,7 +59,7 @@ const PatientCare = () => {
             </div>
           </div>
         </div>
-        <div className="upcomingtask-card col-lg-5">
+        <div className="upcomingtask-card col-lg-6">
           <div className="upcomingtask-inner-content">
             <p className="upcomingtask-inner-data">Upcoming Tasks</p>
           </div>

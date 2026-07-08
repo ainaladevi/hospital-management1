@@ -66,7 +66,11 @@ function LoginForm() {
         else if(response.user.role === "Pharmacist"){
           navigate("/pharma")
         } else if(response.user.role === "Lab Technician"){
-          navigate("/lab")
+          navigate("/labtechnician")
+        } else if(response.user.role === "Inventory Manager"){
+          navigate("/inventorymanager")
+        } else if(response.user.role === "Accountant"){
+          navigate("/accountant")
         }
          else {
           navigate("/placeholder");

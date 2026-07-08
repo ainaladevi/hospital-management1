@@ -1,29 +1,24 @@
-import "./App.css";
+import "./styles/App.css";
 import { Navigate, Route, Routes } from "react-router-dom";
-import Sidebar from "./Hospital Website/Sidebar";
-import Navbar from "./Hospital Website/Navbar";
-import Dashboard from "./Hospital Website/Dashboard";
-import TestQueue from "./Hospital Website/TestQueue";
-import ResultEntry from "./Hospital Website/ResultEntry";
-import SampleCollection from "./Hospital Website/SampleCollection";
+import DashboardLayout from "./layouts/DashboardLayout";
+import DashboardPage from "./pages/DashboardPage";
+import ResultEntryPage from "./pages/ResultEntryPage";
+import SampleCollectionPage from "./pages/SampleCollectionPage";
 
 function App() {
   return (
     <div className="App">
-       <div className="app-layout">
-        <Sidebar />
-        <div className="content">
-          <Navbar />
-          <main className="page-content">
-            <Routes>
-              <Route path="/" element={<Dashboard />} />
-              <Route path="/sample-collection" element={<SampleCollection />} />
-              <Route path="/results-entry" element={<ResultEntry />} />
-              <Route path="*" element={<Navigate to="/" replace />} />
-            </Routes>
-          </main>
-        </div>
-      </div>
+      <Routes>
+        <Route path="/" element={<DashboardLayout />}>
+          <Route index element={<DashboardPage />} />
+
+          <Route path="sample-collection" element={<SampleCollectionPage />} />
+
+          <Route path="results-entry" element={<ResultEntryPage />} />
+
+          <Route path="test-queue" element={<Navigate to="/" replace />} />
+        </Route>
+      </Routes>
     </div>
   );
 }

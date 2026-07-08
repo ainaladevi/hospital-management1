@@ -7,7 +7,7 @@ import { LuClipboardList } from "react-icons/lu";
 
 const HospitalData = () => {
   return (
-    <section className="container hospital-data">
+    <section className="container-fluid p-0 hospital-data">
       <div className="beds">
         <div className="beds-card">
           <div className="beds-inner-data">

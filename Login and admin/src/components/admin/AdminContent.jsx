@@ -80,8 +80,8 @@ function RevenueChart() {
     <div className="dash-card d-flex flex-column gap-4">
       <div className="d-flex justify-content-between align-items-start">
         <div className="d-flex flex-column gap-1">
-          <h4 className="dash-card-title fw-bold">Revenue Trend</h4>
-          <p className="page-subtitle mb-0">Last 7 months performance</p>
+          <h4 className="card-title mb-0">Revenue Trend</h4>
+          <p className="card-subtitle mb-0">Last 7 months performance</p>
         </div>
         <span className="status-badge status-active mt-1">+12% growth</span>
       </div>
@@ -102,9 +102,11 @@ function RevenueChart() {
 
 function PatientDistributionChart() {
   return (
-    <div className="dash-card d-flex flex-column">
-      <h4 className="card-title">Patient Distribution</h4>
-      <p className="card-subtitle mb-2">Current patient types</p>
+    <div className="dash-card d-flex flex-column gap-4">
+      <div className="d-flex flex-column gap-1">
+        <h4 className="card-title mb-0">Patient Distribution</h4>
+        <p className="card-subtitle mb-0">Current patient types</p>
+      </div>
       <div className="donut-chart-size mx-auto">
         <PieChart width={200} height={200}>
           <Pie data={PATIENT_DATA} innerRadius={65} outerRadius={85} paddingAngle={5} dataKey="value">
@@ -185,7 +187,7 @@ function SystemAlerts() {
 function SummaryCard({ title, value, Icon, iconColorClass, isStatus }) {
   return (
     <div className="col-12 col-md-6 col-xl-3 col-lg-3">
-      <div className="dash-card d-flex flex-column justify-content-center p-3 gap-1">
+      <div className="dash-card d-flex flex-column justify-content-center gap-1">
         <div className="d-flex align-items-center gap-2">
           <Icon size={16} className={iconColorClass} />
           <span className="text-secondary txt-13">{title}</span>
@@ -207,7 +209,7 @@ function SummaryCard({ title, value, Icon, iconColorClass, isStatus }) {
 
 function AdminContent() {
   return (
-    <div className="container-fluid py-3 admin-content-container">
+    <div className="admin-content-container">
       <div className="d-flex justify-content-between align-items-center">
         <div>
           <h2 className="page-title">Command Center</h2>
@@ -224,12 +226,12 @@ function AdminContent() {
           </button>
         </div>
       </div>
-      <div className="row g-3 mb-3">
+      <div className="row g-4">
         {KPI_CARDS_DATA.map((kpi) => (
           <KpiCard key={kpi.id} {...kpi} />
         ))}
       </div>
-      <div className="row g-3">
+      <div className="row g-4">
         <div className="col-12 col-xl-8 col-lg-8">
           <RevenueChart />
         </div>
@@ -237,7 +239,7 @@ function AdminContent() {
           <PatientDistributionChart />
         </div>
       </div>
-      <div className="row g-3">
+      <div className="row g-4">
         <div className="col-12 col-xl-8 col-lg-8">
           <DepartmentPerformanceChart />
         </div>
@@ -245,7 +247,7 @@ function AdminContent() {
           <SystemAlerts />
         </div>
       </div>
-      <div className="row g-3">
+      <div className="row g-4">
         {SUMMARY_CARDS_DATA.map((card) => (
           <SummaryCard key={card.id} {...card} />
         ))}

@@ -44,10 +44,10 @@ h1, h2, h3, h4, h5, h6 {
   height: 64px;
   display: flex;
   align-items: center;
-  justify-content: space-between;
   padding: 0 16px;
   border-bottom: 1px solid var(--color-border);
   background-color: var(--color-white);
+  position: relative;
 }
 
 .sidebar-brand-wrapper {
@@ -82,23 +82,32 @@ h1, h2, h3, h4, h5, h6 {
   color: var(--color-text-dark);
 }
 
-.sidebar-close-btn {
-  width: 36px;
-  height: 36px;
+.admin-sidebar .sidebar-close-btn {
+  width: 32px;
+  height: 32px;
   border-radius: var(--border-radius-md);
-  padding: 8px;
+  padding: 4px;
   display: flex;
   align-items: center;
   justify-content: center;
   background: transparent;
   border: none;
   cursor: pointer;
-  color: var(--color-text-dark);
+  color: var(--color-text-muted);
   transition: background-color 0.2s;
+  position: absolute;
+  right: 12px;
+  z-index: 10;
 }
 
-.sidebar-close-btn:hover {
+.admin-sidebar .sidebar-close-btn:hover {
   background-color: var(--bg-light);
+  color: var(--color-text-dark);
+}
+
+.admin-sidebar .sidebar-close-btn svg {
+  width: 16px;
+  height: 16px;
 }
 
 .sidebar-nav {
@@ -138,12 +147,18 @@ h1, h2, h3, h4, h5, h6 {
   font-size: 18px;
 }
 
-.sidebar-footer {
+.admin-sidebar .sidebar-footer {
   padding: 16px;
   border-top: 1px solid var(--color-border);
   display: flex;
   flex-direction: column;
   gap: 10px;
+  position: static;
+  width: 100%;
+  height: auto;
+  border-right: none;
+  left: auto;
+  bottom: auto;
 }
 
 .sidebar-user-profile {
@@ -336,7 +351,7 @@ h1, h2, h3, h4, h5, h6 {
 .admin-content-container {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 24px;
 }
 
 .page-title {

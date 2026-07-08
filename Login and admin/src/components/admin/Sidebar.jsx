@@ -19,7 +19,7 @@ function Sidebar({ isOpen, onClose }) {
           </div>
           <span className="sidebar-brand-name">MediCare HIS</span>
         </div>
-        <button className="sidebar-close-btn" onClick={onClose} aria-label="Close sidebar">
+        <button className="sidebar-close-btn" aria-label="Close sidebar">
           <BsXLg size={20} />
         </button>
       </div>
