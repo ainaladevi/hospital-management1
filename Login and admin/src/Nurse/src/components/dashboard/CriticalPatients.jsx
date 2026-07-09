@@ -4,7 +4,7 @@ import { MdWarningAmber } from "react-icons/md";
 const CriticalPatients = () => {
   return (
     <section className='container-fluid p-0 patients-section'>
-        <div className="patients-main w-100">
+        <div className="patients-main">
             <div className="cpatients-data">
                <MdWarningAmber color="#E7000B" size={20} />
                <span className='cpatients-inner-data'>Critical Patients - Immediate Attention Required</span>

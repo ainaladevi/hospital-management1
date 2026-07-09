@@ -17,7 +17,7 @@ const Sidebar = () => {
         id="sidebarMenu"
         className="collapse d-lg-block sidebar collapse bg-white"
       >
-            <div className="position-fixed" style={{width: "210px"}}>
+            <div className="position-fixed" style={{width: "255.2px"}}>
               <div className="list-group list-group-flush ms-1 mt-1">
                 <div className="header">
                               <div className="header-content">
@@ -36,7 +36,7 @@ const Sidebar = () => {
         
             <div className="dashboard-item">
             <NavLink
-              to="/nurse"
+              to="/"
               end
               style={{width: "100%"}}
               className={({ isActive})=>isActive ? "sidebar-items active-menu":"sidebar-items"}
@@ -47,7 +47,7 @@ const Sidebar = () => {
               </span>
             </NavLink></div>
             <NavLink
-              to="/nurse/BedManagement"
+              to="/BedManagement"
               className={({ isActive})=>isActive ? "sidebar-items active-menu":"sidebar-items"}
             >
               <span className="bed-management">
@@ -56,7 +56,7 @@ const Sidebar = () => {
               </span>
             </NavLink>
             <NavLink
-              to="/nurse/Patientcarepage"
+              to="/Patientcarepage"
               className={({ isActive})=>isActive ? "sidebar-items active-menu":"sidebar-items"}
             >
               <span className="patient">
@@ -65,7 +65,7 @@ const Sidebar = () => {
               </span>
             </NavLink>
             <NavLink
-              to="/nurse/VitalsMonitoring"
+              to="/VitalsMonitoring"
               className={({ isActive})=>isActive ? "sidebar-items active-menu":"sidebar-items"}
             >
               <span className="vital">
@@ -74,7 +74,7 @@ const Sidebar = () => {
               </span>
             </NavLink>
             <NavLink
-              to="/nurse/TasksPage"
+              to="/TasksPage"
               className={({ isActive})=>isActive ? "sidebar-items active-menu":"sidebar-items"}
             >
               <span className="task">
@@ -85,7 +85,7 @@ const Sidebar = () => {
           </div>
         </div>
       </nav>
-        <div className="sidebar-footer position-fixed" style={{width: "210px"}}>
+        <div className="sidebar-footer position-fixed" style={{width: "255.2px"}}>
           <div className="footer-admin">
             <img src={admin} />
             <div>
